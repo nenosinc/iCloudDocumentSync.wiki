@@ -8,7 +8,7 @@ If you have heard of iCloud before and you're really frustrated with how complic
 ## Table of Contents
 * [What is iCloud](https://github.com/iRareMedia/iCloudDocumentSync/wiki/What-is-iCloud)
 * [Adding iCloud to Your Project](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Adding-iCloud)
-* Integrating iCloud Document Sync
+* [Integrating iCloud Document Sync](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Integration)
 * Methods and Functions
 * Delegates
 
