@@ -11,6 +11,7 @@ If you have heard of iCloud before and you're really frustrated with how complic
 * [Integrating iCloud Document Sync](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Integration)
 * Methods and Functions
 * Delegates
+* [More Documentation](https://github.com/iRareMedia/iCloudDocumentSync/wiki/More-Documentation)
 
 ## Contribution
 We'd love to hear from you. Send us a message at development@iraremedia.com . Fork this project, then submit a pull request later so we can see all of your awesome changes! Think this project is perfect the way it is? Star it!
