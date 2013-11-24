@@ -1,3 +1,5 @@
+Learn about the main methods available in the iCloud Document Sync project. Check the documentation included with the project for more detailed information.
+
 ### Checking for iCloud Availability
 iCloud Document Sync checks for iCloud availability before performing any iCloud-related operations. Any iCloud Document Sync methods may return prematurely and without warning if iCloud is unavailable. Therefore, you should always check if iCloud is available before performing any iCloud operations.
 
@@ -110,3 +112,7 @@ Monitor changes in a document's state by subscribing a specific target / selecto
 Stop monitoring changes in a document's state by removing notifications for a specific target.
 
     BOOL success = [[iCloud sharedCloud] stopMonitoringDocumentStateChangesForFile:@"docName.ext" onTarget:self];
+
+***
+
+Return to [Table of Contents](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Table-of-Contents)
