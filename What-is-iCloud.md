@@ -15,4 +15,4 @@ If you're still interested, read these two articles before continuing so you can
 
 ***
 
-Return to Table of Contents
+Return to [Table of Contents](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Table-of-Contents)
