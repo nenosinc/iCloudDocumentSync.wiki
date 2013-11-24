@@ -1,5 +1,3 @@
-![iCloud Banner](https://raw.github.com/iRareMedia/iCloudDocumentSync/feature/iCloud%20App%20-%20iOS/CloudBanner.png) 
-
 iCloud is a cloud service provided by Apple that lets users sync their content across all of their devices (Mac, iPhone, iPad, and iPod Touch). iCloud was introduced with iOS 5 on October 12, 2011. The service has over 300 million users (April 2013). iCloud is now available on all iPhones, iPads, iPod Touches, and Macs running iOS 5+ or OSX 10.7+.
 
 As a developer it's a good idea to integrate iCloud with your app. Unfortunately, Apple doesn't provide any easy, semi-easy, straightforward, or even a somewhat-straightforward way to integrate iCloud into your app.
