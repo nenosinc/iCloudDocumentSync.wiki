@@ -9,3 +9,7 @@ Adding iCloud Document sync to your project is easy. Follow these steps to get e
 	    [cloud setDelegate:self];  // Set this if you plan to use the delegate, which is very useful
   
 5. Use it!
+
+***
+
+Return to [Table of Contents](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Table-of-Contents)
