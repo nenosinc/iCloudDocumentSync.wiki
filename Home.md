@@ -1,9 +1,9 @@
 Welcome to the iCloud Document Sync wiki!
-iCloud Document Sync lets developers integrate the iCloud API into their application in only a few simple steps. We've taken hundreds of lines of code required to use iCloud and condensed it down into only a few lines and functions.
+iCloud Document Sync lets developers integrate the iCloud APIs into their iOS applications quickly and easily. This is how iCloud document-storage and management should've been out of the box from Apple. We've taken hundreds of lines of code required to use iCloud and condensed it down into only a few lines and functions. In a simple iOS project it only takes a few minutes to get iCloud up and running using iCloud Document Sync.
 
-If you've never heard of or haven't setup iCloud before, head over to the Apple Developer website and get your provisioning profiles, certificates, and entitlements files setup then come back here. Once you get all of your provisioning profiles and certificates, check out the "Adding iCloud to Your Project" page of this wiki.
+Don't understand what iCloud is, or how it works? We recommend reading over the official [developer documentation from Apple](https://developer.apple.com/icloud/index.php). You don't have to read all of it though - iCloud Document Sync is supposed to make your job easier!
 
-If you have heard of iCloud before and you're really frustrated with how complicated it is... this is the place you need to be, but first understand what this simple iCloud class does. Once you've done that, make sure you've added iCloud to your project. If you haven't, head over to the "Adding iCloud to Your Project" page of this wiki. If you have, continue to the "Integrating iCloud Document Sync" page of this wiki.
+If you have heard of iCloud before and you're really frustrated with how complicated it is, then this is the project you need. If you just want an easier way to add iCloud document storage to your iOS app, this is a project for you. 
 
 ## Table of Contents
 * [What is iCloud](https://github.com/iRareMedia/iCloudDocumentSync/wiki/What-is-iCloud)
@@ -13,5 +13,5 @@ If you have heard of iCloud before and you're really frustrated with how complic
 * Delegates
 * [More Documentation](https://github.com/iRareMedia/iCloudDocumentSync/wiki/More-Documentation)
 
-## Contribution
-We'd love to hear from you. Send us a message at development@iraremedia.com . Fork this project, then submit a pull request later so we can see all of your awesome changes! Think this project is perfect the way it is? Star it!
+## More Info
+This project comes with extensive built-in documentation. Check the Documentation folder in the project's root directory for a `docset` which can be added to Xcode. Also refer to the Readme.md, Contributing.md, and License.md for more information. We'd love to hear from you. Send us a message at contact@iraremedia.com.
