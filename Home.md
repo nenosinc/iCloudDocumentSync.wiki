@@ -14,4 +14,4 @@ If you have heard of iCloud before and you're really frustrated with how complic
 * [More Documentation](https://github.com/iRareMedia/iCloudDocumentSync/wiki/More-Documentation)
 
 ## More Info
-This project comes with extensive built-in documentation. Check the Documentation folder in the project's root directory for a `docset` which can be added to Xcode. Also refer to the Readme.md, Contributing.md, and License.md for more information. We'd love to hear from you. Send us a message at contact@iraremedia.com.
+This project comes with extensive built-in documentation. Check the Documentation folder in the project's root directory for a `docset` which can be added to Xcode. Also refer to the Readme.md, Contributing.md, and License.md for more information.
