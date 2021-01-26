@@ -3,40 +3,52 @@ Learn about the main methods available in the iCloud Document Sync project. Chec
 ### Checking for iCloud Availability
 iCloud Document Sync checks for iCloud availability before performing any iCloud-related operations. Any iCloud Document Sync methods may return prematurely and without warning if iCloud is unavailable. Therefore, you should always check if iCloud is available before performing any iCloud operations.
 
-    BOOL cloudIsAvailable = [[iCloud sharedCloud] checkCloudAvailability];
-    if (cloudIsAvailable) {
-        //YES
-    }
+```objective-c
+BOOL cloudIsAvailable = [[iCloud sharedCloud] checkCloudAvailability];
+if (cloudIsAvailable) {
+    //YES
+}
+```
 
 This checks if iCloud is available by looking for the application's ubiquity token. It returns a boolean value; YES if iCloud is available, and NO if it is not. Check the log / documentation for details on why it may not be available. You can also check for the availability of the iCloud ubiquity *container* by calling the following method:
 
-    BOOL cloudContainerIsAvailable = [[iCloud sharedCloud] checkCloudUbiquityContainer];
+```objective-c
+BOOL cloudContainerIsAvailable = [[iCloud sharedCloud] checkCloudUbiquityContainer];
+```
 
 The `checkCloudAvailability` method will call the `iCloudAvailabilityDidChangeToState: withUbiquityToken: withUbiquityContainer:` delegate method. 
 
 ### Syncing Documents
 To get iCloud Document Sync to initialize for the first time, and continue to update when there are changes you'll need to initialize iCloud. By initializing iCloud, it will start syncing with iCloud for the first time and in the future.  
 
-    [[iCloud sharedCloud] init];
+```objective-c
+[[iCloud sharedCloud] init];
+```
 
 You can manually fetch changes from iCloud too:
 
-    [[iCloud sharedCloud] updateFiles];
+```objective-c
+[[iCloud sharedCloud] updateFiles];
+```
 
 iCloud Document Sync will automatically detect changes in iCloud documents. When something changes the delegate method below is fired and will pass an NSMutableArray of all the files (NSMetadata Items) and their names (NSStrings) stored in iCloud.
 
-    - (void)iCloudFilesDidChange:(NSMutableArray *)files withNewFileNames:(NSMutableArray *)fileNames
+```objective-c
+- (void)iCloudFilesDidChange:(NSMutableArray *)files withNewFileNames:(NSMutableArray *)fileNames
+```
 
 ### Uploading Documents
 iCloud Document Sync uses UIDocument and NSData to store and manage files. All of the heavy lifting with NSData and UIDocument is handled for you. There's no need to actually create or manage any files, just give iCloud Document Sync your data, and the rest is done for you.
 
 To create a new document or save and close an existing one, use the method below.
 
-    [[iCloud sharedCloud] saveAndCloseDocumentWithName:@"Name.ext" withContent:[NSData data] completion:^(UIDocument *cloudDocument, NSData *documentData, NSError *error) {
-        if (error == nil) {
-            // Code here to use the UIDocument or NSData objects which have been passed with the completion handler
-        }
-    }];
+```objective-c
+[[iCloud sharedCloud] saveAndCloseDocumentWithName:@"Name.ext" withContent:[NSData data] completion:^(UIDocument *cloudDocument, NSData *documentData, NSError *error) {
+    if (error == nil) {
+        // Code here to use the UIDocument or NSData objects which have been passed with the completion handler
+    }
+}];
+```
 
 The completion handler will be called when a document is saved or created. The completion handler has a UIDocument and NSData parameter that contain the document and it's contents. The third parameter is an NSError that will contain an error if one occurs, otherwise it will be `nil`.
 
@@ -107,12 +119,12 @@ iCloud tracks the state of a document when stored in iCloud. Document states inc
 
 Monitor changes in a document's state by subscribing a specific target / selector / method.
 
-    BOOL success = [[iCloud sharedCloud] monitorDocumentStateForFile:@"docName.ext" onTarget:self withSelector:@selector(methodName:)];
+```objective-c
+BOOL success = [[iCloud sharedCloud] monitorDocumentStateForFile:@"docName.ext" onTarget:self withSelector:@selector(methodName:)];
+```
 
 Stop monitoring changes in a document's state by removing notifications for a specific target.
 
-    BOOL success = [[iCloud sharedCloud] stopMonitoringDocumentStateChangesForFile:@"docName.ext" onTarget:self];
-
-***
-
-Return to [Table of Contents](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Table-of-Contents)
+```objective-c
+BOOL success = [[iCloud sharedCloud] stopMonitoringDocumentStateChangesForFile:@"docName.ext" onTarget:self];
+```
