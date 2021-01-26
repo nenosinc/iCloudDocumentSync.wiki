@@ -5,7 +5,3 @@ Setting up iCloud is simple. Below are a few brief steps on how to do it right f
 3. Click on the *Capabilities* tab  
 4. Switch iCloud to **ON** and add your ubiquity container (this is different from your bundle ID and can be used in different apps that share the same iCloud storage, like a Mac and iOS edition of the same app)  
 5. Click on the *General* tab and then add the `iCloud.framework` to your project  
-
-***
-
-Return to [Table of Contents](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Table-of-Contents)
