@@ -12,7 +12,3 @@ The iCloud Document Sync project is purely for use with iCloud **Document Storag
 If you're still interested, read these two articles before continuing so you can fully grasp what iCloud is and how it works:
 * [Wikipedia Article](http://en.wikipedia.org/wiki/Icloud)
 * [Apple Documentation](https://developer.apple.com/icloud/index.php)
-
-***
-
-Return to [Table of Contents](https://github.com/iRareMedia/iCloudDocumentSync/wiki/Table-of-Contents)
